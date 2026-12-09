@@ -67,6 +67,7 @@ Right-click the tray icon:
 | **Start with Windows** | Starts the script automatically when you log in, **with no admin pop-up**. Click again to turn it off. |
 | **Num Lock on at sign-in screen** | Turns Num Lock on before you log in, so your PIN works first time. |
 | **Exit** | Closes the script. |
+| **Uninstall AlwaysNumLock...** | Removes its startup task and settings, turns off the sign-in screen setting, and deletes the program file you launched. |
 
 > 💡 If you move the script to another folder, just tick **Start with Windows** again.
 
@@ -93,12 +94,7 @@ flowchart LR
 
 ## 🗑️ Uninstall
 
-1. Right-click the tray icon → **untick Start with Windows** *(removes its startup task)*.
-2. *(Optional)* **untick Num Lock on at sign-in screen** to give Windows back its default.
-3. Right-click the tray icon → **Exit**.
-4. Delete `AlwaysNumLock.exe` / `Numlock.ahk` and `AlwaysNumLock.ini` next to it.
-
-> ⚠️ **Already deleted it?** The startup task is left behind. Press `Win + R` → `taskschd.msc` → right-click **AlwaysNumLock (AutoHotkey)** → **Delete**.
+Right-click the tray icon → **Uninstall AlwaysNumLock...** and confirm. It removes its startup task and `AlwaysNumLock.ini`, turns off Num Lock at the Windows sign-in screen, and deletes the `.exe` or `.ahk` file you launched. It leaves other files in that folder alone.
 
 ---
 
